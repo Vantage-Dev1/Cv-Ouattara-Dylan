@@ -128,6 +128,9 @@ main section {
 
 }
 
+
+    
+
 .effet-survol {
     display: flex;
     justify-content: space-between;
@@ -161,9 +164,14 @@ main section {
     font-size: small;
 
 }
+ 
+.langues, ul{
+    list-style: none;
+    padding: 0 px;
+    margin: 0 px;
+}
 
-
-ul {
+.square{
     list-style-type: square;
 
 }
@@ -218,6 +226,8 @@ footer {
     margin: -10px;
 
 }
+
+
 
 footer img {
     height: 20px;
